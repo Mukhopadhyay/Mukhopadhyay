@@ -7,10 +7,11 @@ I'm Pranesh, an ML engineer living in Bengaluru, with six and a half years of pr
 [![Kaggle](https://img.shields.io/badge/Kaggle-30363d?style=flat-square)](https://www.kaggle.com/praneshmukhopadhyay)
 [![Email](https://img.shields.io/badge/Email-30363d?style=flat-square)](mailto:pranesh.mukhopadhyay@outlook.com)
 
+<!-- Keep the wide dark map first: for anyone with a fixed dark theme, GitHub ignores the width and shows the first dark source. -->
 <picture>
-  <source media="(max-width: 768px) and (prefers-color-scheme: dark)" srcset="assets/map-dark-phone.svg">
+  <source media="(prefers-color-scheme: dark) and (min-width: 769px)" srcset="assets/map-dark.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/map-dark-phone.svg">
   <source media="(max-width: 768px)" srcset="assets/map-light-phone.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/map-dark.svg">
   <img src="assets/map-light.svg" width="100%" alt="A map linking seven projects to their tools. Agent harness, from scratch, being built now: sandbox, policies, skills, artifacts, LLMs. Agentic RAG, checks its own answers: Qdrant vector DB, LangGraph, LangChain, LLMs, PyTorch, scikit-learn, Docker. Onboarding agents, 16–20 hours saved a week: LangChain, async FastAPI, Redis, PostgreSQL, LLMs. Order dispatch, 30+ orders a minute: async FastAPI, Celery job queues, real-time batching, Redis, PostgreSQL, Docker. Delivery ETAs, 75% more accurate: async FastAPI, TensorFlow, MLflow, geofence caching, Redis. pyfake, a Python library on PyPI: Pydantic. Synapse, a map of LLM ideas: LLMs. Related skills: LoRA fine-tuning, vLLM, MCP, Kubernetes.">
 </picture>
 
