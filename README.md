@@ -17,11 +17,11 @@ I'm Pranesh, an ML engineer living in Bengaluru, with six and a half years of pr
 
 <sub>Big dots are things I've built. Small dots are the tools and ideas behind them. The red one is what I'm on now.</sub>
 
-**Agent harness**<br>
-Written from scratch at Infosys. I built the sandboxed bash execution, the policy system, artifact generation and skill execution.
+**Enterprise Agent harness**<br>
+Currently building an enterprise agent harness from scratch at my current company, building scalable cloud sandbox environments, policy management, skill plane and an artifact plane all connected to a fail safe LLM orchestration layer.
 
-**[Agentic RAG](https://github.com/Mukhopadhyay/AgenticRAG-VL)**<br>
-Answers questions over PDFs with LangGraph agents that grade what they retrieve, check their own answer and retry. Search runs on Qdrant. The repo also has an embedder I fine-tuned on the same documents.
+<!-- **[Agentic RAG](https://github.com/Mukhopadhyay/AgenticRAG-VL)**<br>
+Answers questions over PDFs with LangGraph agents that grade what they retrieve, check their own answer and retry. Search runs on Qdrant. The repo also has an embedder I fine-tuned on the same documents. -->
 
 **[pyfake](https://github.com/Mukhopadhyay/pyfake)** <a href="https://pypi.org/project/pyfake/"><img align="absmiddle" alt="PyPI version" src="https://img.shields.io/pypi/v/pyfake?style=flat-square&labelColor=30363d&color=59636e&label=pypi"></a> <a href="https://github.com/Mukhopadhyay/pyfake/actions/workflows/test.yml"><img align="absmiddle" alt="Test status" src="https://img.shields.io/github/actions/workflow/status/Mukhopadhyay/pyfake/test.yml?branch=master&style=flat-square&labelColor=30363d&color=59636e&label=tests"></a><br>
 Reads a Pydantic model and returns fake data that passes its validation. `uv add pyfake` or [read the docs](https://mukhopadhyay.is-a.dev/pyfake/).
@@ -29,5 +29,5 @@ Reads a Pydantic model and returns fake data that passes its validation. `uv add
 **[Synapse](https://github.com/Mukhopadhyay/synapse)** <a href="https://synapse-kappa-three.vercel.app"><img align="absmiddle" alt="Open the live map" src="https://img.shields.io/website?url=https%3A%2F%2Fsynapse-kappa-three.vercel.app&style=flat-square&labelColor=30363d&label=map&up_message=live&up_color=59636e"></a><br>
 The same idea as the map above, for LLM concepts: what to read first, and what builds on it.
 
-**Dispatch, ETAs and onboarding agents**<br>
+**Dispatch, ETAs and SKU onboarding Agents**<br>
 Built for a delivery business at Spiritzone, 2021 to 2026. [More on my site](https://mukhopadhyay.is-a.dev/experience)
